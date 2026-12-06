@@ -1,0 +1,45 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+"B1, Birmingham (Reino Unido)",alquiler,todos,45,1100,950.0,1200.0,1427,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b1-birmingham-reino-unido,diciembre de 2026
+"B1, Birmingham (Reino Unido)",alquiler,Apartamentos,42,1100,,,1427,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b1-birmingham-reino-unido,diciembre de 2026
+"B12, Birmingham (Reino Unido)",alquiler,todos,40,1050,894.0,1125.0,1362,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b12-birmingham-reino-unido,diciembre de 2026
+"B12, Birmingham (Reino Unido)",alquiler,Apartamentos,39,1050,,,1362,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b12-birmingham-reino-unido,diciembre de 2026
+"B16, Birmingham (Reino Unido)",alquiler,todos,50,1223,1113.0,1400.0,1586,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b16-birmingham-reino-unido,diciembre de 2026
+"B16, Birmingham (Reino Unido)",alquiler,Apartamentos,43,1225,,,1589,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b16-birmingham-reino-unido,diciembre de 2026
+"B29, Birmingham (Reino Unido)",alquiler,todos,79,135,115.0,375.0,175,1.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b29-birmingham-reino-unido,diciembre de 2026
+"B29, Birmingham (Reino Unido)",alquiler,Casas,71,135,,,175,1.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b29-birmingham-reino-unido,diciembre de 2026
+"B3, Birmingham (Reino Unido)",alquiler,todos,34,1634,1418.0,1920.0,2120,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b3-birmingham-reino-unido,diciembre de 2026
+"B3, Birmingham (Reino Unido)",alquiler,Apartamentos,34,1634,,,2120,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b3-birmingham-reino-unido,diciembre de 2026
+"B5, Birmingham (Reino Unido)",alquiler,todos,32,1249,1066.0,1494.0,1621,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-b5-birmingham-reino-unido,diciembre de 2026
+Birmingham (Reino Unido),alquiler,todos,481,1150,995.0,1400.0,1492,19.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-birmingham-reino-unido,diciembre de 2026
+Birmingham (Reino Unido),alquiler,Apartamentos,338,1150,,,1492,20.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-birmingham-reino-unido,diciembre de 2026
+Birmingham (Reino Unido),alquiler,Casas,115,1250,,,1622,16.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-birmingham-reino-unido,diciembre de 2026
+London (Reino Unido),alquiler,todos,848,2250,1675.0,2950.0,2919,36.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-londres-reino-unido,diciembre de 2026
+London (Reino Unido),alquiler,Apartamentos,646,2329,,,3021,37.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-londres-reino-unido,diciembre de 2026
+London (Reino Unido),alquiler,Casas,85,2750,,,3568,27.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-londres-reino-unido,diciembre de 2026
+London (Reino Unido),alquiler,Estudios y apartaestudios,91,1438,,,1866,51.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-londres-reino-unido,diciembre de 2026
+"M1, Manchester (Reino Unido)",alquiler,todos,47,1547,1309.0,1998.0,2007,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m1-manchester-reino-unido,diciembre de 2026
+"M1, Manchester (Reino Unido)",alquiler,Apartamentos,42,1595,,,2069,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m1-manchester-reino-unido,diciembre de 2026
+"M14, Manchester (Reino Unido)",alquiler,todos,103,2514,1650.0,3554.0,3262,28.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m14-manchester-reino-unido,diciembre de 2026
+"M14, Manchester (Reino Unido)",alquiler,Casas,90,2773,,,3598,28.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m14-manchester-reino-unido,diciembre de 2026
+"M15, Manchester (Reino Unido)",alquiler,todos,54,1590,1256.0,2064.0,2063,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m15-manchester-reino-unido,diciembre de 2026
+"M15, Manchester (Reino Unido)",alquiler,Apartamentos,47,1580,,,2050,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m15-manchester-reino-unido,diciembre de 2026
+"M16, Manchester (Reino Unido)",alquiler,todos,42,1298,1031.0,1399.0,1683,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m16-manchester-reino-unido,diciembre de 2026
+"M16, Manchester (Reino Unido)",alquiler,Apartamentos,39,1315,,,1706,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m16-manchester-reino-unido,diciembre de 2026
+"M3, Manchester (Reino Unido)",alquiler,todos,71,1450,1250.0,1813.0,1881,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m3-manchester-reino-unido,diciembre de 2026
+"M3, Manchester (Reino Unido)",alquiler,Apartamentos,68,1475,,,1914,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m3-manchester-reino-unido,diciembre de 2026
+"M4, Manchester (Reino Unido)",alquiler,todos,80,1550,1348.0,1696.0,2011,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m4-manchester-reino-unido,diciembre de 2026
+"M4, Manchester (Reino Unido)",alquiler,Apartamentos,78,1550,,,2011,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m4-manchester-reino-unido,diciembre de 2026
+"M50, Manchester (Reino Unido)",alquiler,todos,46,1350,1275.0,1580.0,1752,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m50-manchester-reino-unido,diciembre de 2026
+"M50, Manchester (Reino Unido)",alquiler,Apartamentos,44,1375,,,1784,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-m50-manchester-reino-unido,diciembre de 2026
+Manchester (Reino Unido),alquiler,todos,871,1450,1200.0,2020.0,1881,24.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-manchester-reino-unido,diciembre de 2026
+Manchester (Reino Unido),alquiler,Apartamentos,507,1350,,,1752,24.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-manchester-reino-unido,diciembre de 2026
+Manchester (Reino Unido),alquiler,Casas,321,1850,,,2400,25.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-manchester-reino-unido,diciembre de 2026
+"Nw2, London (Reino Unido)",alquiler,todos,37,2189,2050.0,2675.0,2840,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-nw2-londres-reino-unido,diciembre de 2026
+"Nw2, London (Reino Unido)",alquiler,Apartamentos,36,2194,,,2847,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-nw2-londres-reino-unido,diciembre de 2026
+Reino Unido,alquiler,todos,2195,1550,1175.0,2375.0,2011,26.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-reino-unido,diciembre de 2026
+Reino Unido,alquiler,Apartamentos,1485,1560,,,2024,27.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-reino-unido,diciembre de 2026
+Reino Unido,alquiler,Casas,519,1800,,,2335,23.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-reino-unido,diciembre de 2026
+Reino Unido,alquiler,Estudios y apartaestudios,135,1225,,,1589,48.0,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-reino-unido,diciembre de 2026
+Reino Unido,alquiler,Habitaciones,56,750,,,973,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-reino-unido,diciembre de 2026
+"W2, London (Reino Unido)",alquiler,todos,42,3542,2103.0,7047.0,4595,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-w2-londres-reino-unido,diciembre de 2026
+"W2, London (Reino Unido)",alquiler,Apartamentos,36,3542,,,4595,,GBP,Reino Unido,https://www.aptologia.com/estudios/indice-precios-alquiler-w2-londres-reino-unido,diciembre de 2026

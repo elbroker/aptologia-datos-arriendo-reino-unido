@@ -1,0 +1,13 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+London (Reino Unido),alquiler,<40,73,1550,51,2011,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-londres-reino-unido,diciembre de 2026
+London (Reino Unido),alquiler,40-69,192,2100,39,2725,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-londres-reino-unido,diciembre de 2026
+London (Reino Unido),alquiler,70-99,175,2550,31,3308,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-londres-reino-unido,diciembre de 2026
+London (Reino Unido),alquiler,100-149,62,2800,25,3633,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-londres-reino-unido,diciembre de 2026
+Manchester (Reino Unido),alquiler,40-69,156,1250,22,1622,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-manchester-reino-unido,diciembre de 2026
+Manchester (Reino Unido),alquiler,70-99,119,1885,23,2446,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-manchester-reino-unido,diciembre de 2026
+Manchester (Reino Unido),alquiler,100-149,67,3155,28,4093,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-manchester-reino-unido,diciembre de 2026
+Reino Unido,alquiler,<40,106,1325,45,1719,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-reino-unido,diciembre de 2026
+Reino Unido,alquiler,40-69,473,1410,25,1829,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-reino-unido,diciembre de 2026
+Reino Unido,alquiler,70-99,354,2138,26,2773,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-reino-unido,diciembre de 2026
+Reino Unido,alquiler,100-149,149,2800,25,3633,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-reino-unido,diciembre de 2026
+Reino Unido,alquiler,150+,39,2859,14,3709,GBP,Reino Unido,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-reino-unido,diciembre de 2026
